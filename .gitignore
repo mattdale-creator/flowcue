@@ -1,0 +1,5 @@
+node_modules/
+.task-queue.json
+.env
+.DS_Store
+*.log

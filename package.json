@@ -1,0 +1,21 @@
+{
+  "name": "flowcue",
+  "version": "1.0.0",
+  "description": "Flowcue - Cue it up with just the letter Q. Stream your thoughts, queue your tasks.",
+  "main": "cli.js",
+  "bin": {
+    "flowcue": "./cli.js",
+    "q": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ai", "task-queue", "claude", "automation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
